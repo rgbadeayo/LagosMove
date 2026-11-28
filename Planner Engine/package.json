@@ -1,0 +1,2 @@
+{ "name": "lagosmove-route-planner", "version": "0.2.0", "private": true,
+  "scripts": { "demo": "node demo.js" } }
